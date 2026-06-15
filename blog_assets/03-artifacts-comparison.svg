@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="t3-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="t3-a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#64748b"/><stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="t3-b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="t3-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="11" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="760" rx="24" fill="url(#t3-bg)"/>
+  <rect x="48" y="40" width="60" height="8" rx="4" fill="url(#t3-b)"/>
+  <text x="48" y="92" font-size="40" font-weight="700" fill="#0f172a">Comparison of Key Artifacts</text>
+  <text x="48" y="128" font-size="20" fill="#475569">The same seven capabilities — documented as concepts vs. shipped as running code.</text>
+
+  <g filter="url(#t3-sh)">
+    <rect x="48" y="168" width="1184" height="556" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <!-- column headers -->
+  <text x="80" y="208" font-size="15" font-weight="700" fill="#64748b" letter-spacing="1">CAPABILITY</text>
+  <g transform="translate(470,180)">
+    <rect x="0" y="0" width="340" height="40" rx="12" fill="url(#t3-a)"/>
+    <text x="170" y="26" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Atlas — Baseline</text>
+  </g>
+  <g transform="translate(852,180)">
+    <rect x="0" y="0" width="348" height="40" rx="12" fill="url(#t3-b)"/>
+    <text x="174" y="26" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Neo MCP</text>
+  </g>
+
+  <!-- rows -->
+  <g font-size="15.5">
+    <!-- row template: y baseline -->
+    <!-- 1 Registry -->
+    <rect x="64" y="240" width="1152" height="64" rx="10" fill="#f8fafc"/>
+    <text x="80" y="278" font-weight="700" fill="#0f172a">Registry</text>
+    <text x="470" y="278" fill="#64748b">Documented in design docs</text>
+    <text x="852" y="278" fill="#1e293b">Implemented <tspan font-weight="700" fill="#4338ca">ServerRegistry</tspan> with CRUD</text>
+
+    <!-- 2 Governance -->
+    <text x="80" y="344" font-weight="700" fill="#0f172a">Governance</text>
+    <text x="470" y="344" fill="#64748b">Proposed policy layers</text>
+    <text x="852" y="344" fill="#1e293b">Policy engine in middleware pipeline</text>
+
+    <!-- 3 Context -->
+    <rect x="64" y="372" width="1152" height="64" rx="10" fill="#f8fafc"/>
+    <text x="80" y="402" font-weight="700" fill="#0f172a">Context</text>
+    <text x="80" y="422" font-weight="700" fill="#0f172a">Management</text>
+    <text x="470" y="410" fill="#64748b">Specified budgets &amp; compression</text>
+    <text x="852" y="410" fill="#1e293b">Enforced budget + compression in code</text>
+
+    <!-- 4 Marketplace -->
+    <text x="80" y="476" font-weight="700" fill="#0f172a">Marketplace</text>
+    <text x="470" y="476" fill="#64748b">Designed as a concept</text>
+    <text x="852" y="476" fill="#1e293b">Operational publish / discover / version</text>
+
+    <!-- 5 Observability -->
+    <rect x="64" y="504" width="1152" height="64" rx="10" fill="#f8fafc"/>
+    <text x="80" y="542" font-weight="700" fill="#0f172a">Observability</text>
+    <text x="470" y="542" fill="#64748b">Architecture diagram</text>
+    <text x="852" y="542" fill="#1e293b">Instrumented: metrics, traces, audit, cost</text>
+
+    <!-- 6 Testing -->
+    <text x="80" y="608" font-weight="700" fill="#0f172a">Testing</text>
+    <text x="470" y="608" fill="#64748b">Reference snippets only</text>
+    <text x="852" y="608" fill="#1e293b"><tspan font-weight="700" fill="#047857">141+</tspan> automated unit / integration tests</text>
+
+    <!-- 7 Demo -->
+    <rect x="64" y="636" width="1152" height="64" rx="10" fill="#f8fafc"/>
+    <text x="80" y="666" font-weight="700" fill="#0f172a">Demo /</text>
+    <text x="80" y="686" font-weight="700" fill="#0f172a">Validation</text>
+    <text x="470" y="674" fill="#64748b">No executable demo</text>
+    <text x="852" y="674" fill="#1e293b"><tspan font-family="monospace" fill="#4338ca">demo.py</tspan> runs the full stack end-to-end</text>
+  </g>
+
+  <!-- status dots -->
+  <g>
+    <circle cx="442" cy="273" r="6" fill="#f59e0b"/><circle cx="824" cy="273" r="6" fill="#10b981"/>
+    <circle cx="442" cy="339" r="6" fill="#f59e0b"/><circle cx="824" cy="339" r="6" fill="#10b981"/>
+    <circle cx="442" cy="405" r="6" fill="#f59e0b"/><circle cx="824" cy="405" r="6" fill="#10b981"/>
+    <circle cx="442" cy="471" r="6" fill="#f59e0b"/><circle cx="824" cy="471" r="6" fill="#10b981"/>
+    <circle cx="442" cy="537" r="6" fill="#f59e0b"/><circle cx="824" cy="537" r="6" fill="#10b981"/>
+    <circle cx="442" cy="603" r="6" fill="#f59e0b"/><circle cx="824" cy="603" r="6" fill="#10b981"/>
+    <circle cx="442" cy="669" r="6" fill="#f59e0b"/><circle cx="824" cy="669" r="6" fill="#10b981"/>
+  </g>
+</svg>

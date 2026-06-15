@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="k8-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+    <linearGradient id="k8-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="k8-int" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#334155"/></linearGradient>
+    <linearGradient id="k8-cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <filter id="k8-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/></filter>
+  </defs>
+
+  <rect width="1280" height="640" rx="24" fill="url(#k8-bg)"/>
+  <rect x="48" y="44" width="60" height="8" rx="4" fill="url(#k8-accent)"/>
+  <text x="48" y="98" font-size="38" font-weight="700" fill="#f8fafc">The Operating Model Is the Point</text>
+  <text x="48" y="134" font-size="19" fill="#a5b4fc">The benchmark wasn't measuring MCP implementations — it was measuring two views of enterprise AI engineering.</text>
+
+  <!-- two philosophies -->
+  <g filter="url(#k8-sh)"><rect x="48" y="170" width="576" height="150" rx="18" fill="url(#k8-int)"/></g>
+  <text x="76" y="208" font-size="14" font-weight="700" fill="#cbd5e1" letter-spacing="1.5">INTEGRATION-CENTRIC</text>
+  <text x="76" y="244" font-size="22" font-weight="700" fill="#ffffff">Tools as integrations</text>
+  <text x="76" y="278" font-size="15.5" fill="#cbd5e1">Bespoke auth, error handling, and discovery per</text>
+  <text x="76" y="300" font-size="15.5" fill="#cbd5e1">connection — a web of point-to-point links.</text>
+
+  <g filter="url(#k8-sh)"><rect x="656" y="170" width="576" height="150" rx="18" fill="url(#k8-cap)"/></g>
+  <text x="684" y="208" font-size="14" font-weight="700" fill="#ddd6fe" letter-spacing="1.5">CAPABILITY-CENTRIC</text>
+  <text x="684" y="244" font-size="22" font-weight="700" fill="#ffffff">Tools as managed capabilities</text>
+  <text x="684" y="278" font-size="15.5" fill="#e9d5ff">Registered, versioned, governed assets behind</text>
+  <text x="684" y="300" font-size="15.5" fill="#e9d5ff">one observable middleware stack.</text>
+
+  <!-- three takeaways -->
+  <text x="48" y="376" font-size="15" font-weight="700" fill="#64748b" letter-spacing="1.5">THREE TAKEAWAYS FOR AI PLATFORM LEADERS</text>
+
+  <g filter="url(#k8-sh)"><rect x="48" y="396" width="384" height="196" rx="18" fill="#1e293b" stroke="#334155"/></g>
+  <circle cx="92" cy="440" r="22" fill="url(#k8-accent)"/><text x="92" y="448" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">1</text>
+  <text x="128" y="436" font-size="19" font-weight="700" fill="#f8fafc">Run it, don't</text>
+  <text x="128" y="460" font-size="19" font-weight="700" fill="#f8fafc">document it</text>
+  <text x="72" y="500" font-size="14.5" fill="#94a3b8">Move from architecture decks to</text>
+  <text x="72" y="522" font-size="14.5" fill="#94a3b8">a running, tested, operable</text>
+  <text x="72" y="544" font-size="14.5" fill="#94a3b8">system with fast feedback.</text>
+
+  <g filter="url(#k8-sh)"><rect x="448" y="396" width="384" height="196" rx="18" fill="#1e293b" stroke="#334155"/></g>
+  <circle cx="492" cy="440" r="22" fill="url(#k8-accent)"/><text x="492" y="448" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">2</text>
+  <text x="528" y="436" font-size="19" font-weight="700" fill="#f8fafc">Manage</text>
+  <text x="528" y="460" font-size="19" font-weight="700" fill="#f8fafc">capabilities</text>
+  <text x="472" y="500" font-size="14.5" fill="#94a3b8">Registries, marketplaces, and</text>
+  <text x="472" y="522" font-size="14.5" fill="#94a3b8">lifecycle controls replace</text>
+  <text x="472" y="544" font-size="14.5" fill="#94a3b8">ad-hoc integration boilerplate.</text>
+
+  <g filter="url(#k8-sh)"><rect x="848" y="396" width="384" height="196" rx="18" fill="#1e293b" stroke="#334155"/></g>
+  <circle cx="892" cy="440" r="22" fill="url(#k8-accent)"/><text x="892" y="448" font-size="22" font-weight="700" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="928" y="436" font-size="19" font-weight="700" fill="#f8fafc">Centralize the</text>
+  <text x="928" y="460" font-size="19" font-weight="700" fill="#f8fafc">cross-cutting</text>
+  <text x="872" y="500" font-size="14.5" fill="#94a3b8">Governance, context, and</text>
+  <text x="872" y="522" font-size="14.5" fill="#94a3b8">reliability at the platform level</text>
+  <text x="872" y="544" font-size="14.5" fill="#94a3b8">free agent devs to build value.</text>
+</svg>

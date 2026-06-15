@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 660" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="d7-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffbeb"/><stop offset="1" stop-color="#fef3f2"/></linearGradient>
+    <linearGradient id="d7-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#f43f5e"/></linearGradient>
+    <filter id="d7-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#7c2d12" flood-opacity="0.12"/></filter>
+  </defs>
+
+  <rect width="1280" height="660" rx="24" fill="url(#d7-bg)"/>
+  <rect x="48" y="40" width="60" height="8" rx="4" fill="url(#d7-accent)"/>
+  <text x="48" y="92" font-size="40" font-weight="700" fill="#0f172a">What Neo MCP Doesn't Solve</text>
+  <text x="48" y="128" font-size="20" fill="#78350f">Real tradeoffs to weigh — a platform adds power, but also surface area to operate.</text>
+
+  <!-- 8 cards, 4 cols x 2 rows -->
+  <!-- card geometry: width 282, gap 18, start x 48; row y 168 & 410, height 222 -->
+  <g font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- 1 -->
+    <g filter="url(#d7-sh)"><rect x="48" y="168" width="282" height="216" rx="16" fill="#ffffff" stroke="#fde68a"/></g>
+    <rect x="48" y="168" width="282" height="8" rx="4" fill="#f59e0b"/>
+    <circle cx="90" cy="206" r="20" fill="#fef3c7"/><circle cx="90" cy="206" r="11" fill="none" stroke="#d97706" stroke-width="2.5"/><line x1="90" y1="206" x2="90" y2="199" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/><line x1="90" y1="206" x2="96" y2="210" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="72" y="258" font-size="19" font-weight="700" fill="#0f172a">Added latency</text>
+    <text x="72" y="290" font-size="14.5" fill="#475569">Each middleware hop adds</text>
+    <text x="72" y="312" font-size="14.5" fill="#475569"><tspan font-weight="700" fill="#b45309">~0.5–2 ms</tspan>. Hot paths may</text>
+    <text x="72" y="334" font-size="14.5" fill="#475569">need selective bypass.</text>
+
+    <!-- 2 -->
+    <g filter="url(#d7-sh)"><rect x="348" y="168" width="282" height="216" rx="16" fill="#ffffff" stroke="#fde68a"/></g>
+    <rect x="348" y="168" width="282" height="8" rx="4" fill="#fb923c"/>
+    <circle cx="390" cy="206" r="20" fill="#ffedd5"/><rect x="380" y="196" width="12" height="12" rx="2.5" fill="none" stroke="#ea580c" stroke-width="2.3"/><rect x="390" y="206" width="12" height="12" rx="2.5" fill="#ffedd5" stroke="#ea580c" stroke-width="2.3"/>
+    <text x="372" y="258" font-size="19" font-weight="700" fill="#0f172a">Operational complexity</text>
+    <text x="372" y="290" font-size="14.5" fill="#475569">More services = more failure</text>
+    <text x="372" y="312" font-size="14.5" fill="#475569">domains. Each needs alerts,</text>
+    <text x="372" y="334" font-size="14.5" fill="#475569">monitoring, and runbooks.</text>
+
+    <!-- 3 -->
+    <g filter="url(#d7-sh)"><rect x="648" y="168" width="282" height="216" rx="16" fill="#ffffff" stroke="#fde68a"/></g>
+    <rect x="648" y="168" width="282" height="8" rx="4" fill="#f97316"/>
+    <circle cx="690" cy="206" r="20" fill="#ffedd5"/><rect x="681" y="196" width="18" height="20" rx="2.5" fill="#fff7ed" stroke="#ea580c" stroke-width="2.3"/><line x1="685" y1="202" x2="695" y2="202" stroke="#ea580c" stroke-width="2"/><line x1="685" y1="207" x2="695" y2="207" stroke="#ea580c" stroke-width="2"/><line x1="685" y1="212" x2="692" y2="212" stroke="#ea580c" stroke-width="2"/>
+    <text x="672" y="258" font-size="19" font-weight="700" fill="#0f172a">Learning curve</text>
+    <text x="672" y="290" font-size="14.5" fill="#475569">Policy syntax, compression</text>
+    <text x="672" y="312" font-size="14.5" fill="#475569">tradeoffs, and a marketplace</text>
+    <text x="672" y="334" font-size="14.5" fill="#475569">CLI add onboarding time.</text>
+
+    <!-- 4 -->
+    <g filter="url(#d7-sh)"><rect x="948" y="168" width="284" height="216" rx="16" fill="#ffffff" stroke="#fde68a"/></g>
+    <rect x="948" y="168" width="284" height="8" rx="4" fill="#ef4444"/>
+    <circle cx="990" cy="206" r="20" fill="#fee2e2"/><path d="M982 214 C982 200 997 196 1000 196 C1000 210 992 214 982 214 Z" fill="none" stroke="#dc2626" stroke-width="2.3" stroke-linejoin="round"/><line x1="985" y1="211" x2="997" y2="199" stroke="#dc2626" stroke-width="2"/>
+    <text x="972" y="258" font-size="19" font-weight="700" fill="#0f172a">Over-engineering</text>
+    <text x="972" y="290" font-size="14.5" fill="#475569">A 2-person startup may not</text>
+    <text x="972" y="312" font-size="14.5" fill="#475569">need a full policy engine —</text>
+    <text x="972" y="334" font-size="14.5" fill="#475569">a simple gateway suffices.</text>
+
+    <!-- 5 -->
+    <g filter="url(#d7-sh)"><rect x="48" y="410" width="282" height="216" rx="16" fill="#ffffff" stroke="#fecaca"/></g>
+    <rect x="48" y="410" width="282" height="8" rx="4" fill="#f43f5e"/>
+    <circle cx="90" cy="448" r="20" fill="#ffe4e6"/><rect x="81" y="450" width="5.5" height="8" rx="1" fill="#e11d48"/><rect x="88" y="445" width="5.5" height="13" rx="1" fill="#e11d48"/><rect x="95" y="440" width="5.5" height="18" rx="1" fill="#e11d48"/>
+    <text x="72" y="500" font-size="19" font-weight="700" fill="#0f172a">Data-plane scaling</text>
+    <text x="72" y="532" font-size="14.5" fill="#475569">Registry is process-local;</text>
+    <text x="72" y="554" font-size="14.5" fill="#475569">scaling out needs external</text>
+    <text x="72" y="576" font-size="14.5" fill="#475569">state &amp; consistency care.</text>
+
+    <!-- 6 -->
+    <g filter="url(#d7-sh)"><rect x="348" y="410" width="282" height="216" rx="16" fill="#ffffff" stroke="#fecaca"/></g>
+    <rect x="348" y="410" width="282" height="8" rx="4" fill="#fb7185"/>
+    <circle cx="390" cy="448" r="20" fill="#ffe4e6"/><circle cx="387" cy="445" r="7.5" fill="none" stroke="#e11d48" stroke-width="2.5"/><line x1="392.5" y1="450.5" x2="399" y2="457" stroke="#e11d48" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="372" y="500" font-size="19" font-weight="700" fill="#0f172a">Context fidelity loss</text>
+    <text x="372" y="532" font-size="14.5" fill="#475569">Summarization can drop</text>
+    <text x="372" y="554" font-size="14.5" fill="#475569">fine detail; thresholds must</text>
+    <text x="372" y="576" font-size="14.5" fill="#475569">be tuned per workflow.</text>
+
+    <!-- 7 -->
+    <g filter="url(#d7-sh)"><rect x="648" y="410" width="282" height="216" rx="16" fill="#ffffff" stroke="#fecaca"/></g>
+    <rect x="648" y="410" width="282" height="8" rx="4" fill="#e11d48"/>
+    <circle cx="690" cy="448" r="20" fill="#ffe4e6"/><circle cx="690" cy="448" r="7" fill="none" stroke="#be123c" stroke-width="2.5"/><g stroke="#be123c" stroke-width="2.5" stroke-linecap="round"><line x1="690" y1="435" x2="690" y2="439"/><line x1="690" y1="457" x2="690" y2="461"/><line x1="677" y1="448" x2="681" y2="448"/><line x1="699" y1="448" x2="703" y2="448"/><line x1="681" y1="439" x2="684" y2="442"/><line x1="696" y1="454" x2="699" y2="457"/></g>
+    <text x="672" y="500" font-size="19" font-weight="700" fill="#0f172a">Policy performance</text>
+    <text x="672" y="532" font-size="14.5" fill="#475569">Linear evaluation can lag as</text>
+    <text x="672" y="554" font-size="14.5" fill="#475569">policy count grows — needs</text>
+    <text x="672" y="576" font-size="14.5" fill="#475569">indexing or caching.</text>
+
+    <!-- 8 -->
+    <g filter="url(#d7-sh)"><rect x="948" y="410" width="284" height="216" rx="16" fill="#ffffff" stroke="#fecaca"/></g>
+    <rect x="948" y="410" width="284" height="8" rx="4" fill="#be123c"/>
+    <circle cx="990" cy="448" r="20" fill="#ffe4e6"/><path d="M990 437 l10 4 v7 c0 7 -5 11 -10 13 c-5 -2 -10 -6 -10 -13 v-7 z" fill="none" stroke="#be123c" stroke-width="2.5" stroke-linejoin="round"/><path d="M985 449 l3.5 3.5 l6.5 -7" fill="none" stroke="#be123c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="972" y="500" font-size="19" font-weight="700" fill="#0f172a">Marketplace trust</text>
+    <text x="972" y="532" font-size="14.5" fill="#475569">Approval state ≠ guaranteed</text>
+    <text x="972" y="554" font-size="14.5" fill="#475569">quality. High-assurance needs</text>
+    <text x="972" y="576" font-size="14.5" fill="#475569">scanning &amp; attestation.</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="p5-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="p5-reg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="p5-mkt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="p5-pol" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <linearGradient id="p5-ctx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="p5-agt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#d97706"/></linearGradient>
+    <linearGradient id="p5-orc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f43f5e"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+    <linearGradient id="p5-ent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <filter id="p5-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.14"/></filter>
+  </defs>
+
+  <rect width="1280" height="680" rx="24" fill="url(#p5-bg)"/>
+  <rect x="48" y="40" width="60" height="8" rx="4" fill="url(#p5-mkt)"/>
+  <text x="48" y="92" font-size="40" font-weight="700" fill="#0f172a">Platform Components</text>
+  <text x="48" y="128" font-size="20" fill="#475569">Discovery and governance on top, runtime in the middle, enterprise systems below — all linked through MCP.</text>
+
+  <!-- Tier labels -->
+  <text x="64" y="190" font-size="14" font-weight="700" fill="#94a3b8" letter-spacing="1.5">DISCOVERY &amp; CATALOG</text>
+  <text x="64" y="330" font-size="14" font-weight="700" fill="#94a3b8" letter-spacing="1.5">CONTROL PLANE</text>
+  <text x="64" y="470" font-size="14" font-weight="700" fill="#94a3b8" letter-spacing="1.5">EXECUTION</text>
+  <text x="64" y="600" font-size="14" font-weight="700" fill="#94a3b8" letter-spacing="1.5">SYSTEMS OF RECORD</text>
+
+  <!-- Row 1: Registry + Marketplace -->
+  <g filter="url(#p5-sh)"><rect x="320" y="200" width="300" height="92" rx="16" fill="url(#p5-reg)"/></g>
+  <text x="470" y="244" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Capability Registry</text>
+  <text x="470" y="270" font-size="14" fill="#e0e7ff" text-anchor="middle">canonical servers · tools · resources</text>
+
+  <g filter="url(#p5-sh)"><rect x="660" y="200" width="300" height="92" rx="16" fill="url(#p5-mkt)"/></g>
+  <text x="810" y="244" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Marketplace</text>
+  <text x="810" y="270" font-size="14" fill="#f3e8ff" text-anchor="middle">publish · discover · version · approve</text>
+
+  <!-- Row 2: Policy + Context -->
+  <g filter="url(#p5-sh)"><rect x="320" y="340" width="300" height="92" rx="16" fill="url(#p5-pol)"/></g>
+  <text x="470" y="384" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Policy Engine</text>
+  <text x="470" y="410" font-size="14" fill="#d1fae5" text-anchor="middle">deny → require-approval → allow</text>
+
+  <g filter="url(#p5-sh)"><rect x="660" y="340" width="300" height="92" rx="16" fill="url(#p5-ctx)"/></g>
+  <text x="810" y="384" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Context Manager</text>
+  <text x="810" y="410" font-size="14" fill="#cffafe" text-anchor="middle">budget · compress · prioritize</text>
+
+  <!-- Row 3: Agent Runtime + Orchestrator -->
+  <g filter="url(#p5-sh)"><rect x="320" y="480" width="300" height="92" rx="16" fill="url(#p5-agt)"/></g>
+  <text x="470" y="524" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Agent Runtime</text>
+  <text x="470" y="550" font-size="14" fill="#fff7ed" text-anchor="middle">specialist agents by capability</text>
+
+  <g filter="url(#p5-sh)"><rect x="660" y="480" width="300" height="92" rx="16" fill="url(#p5-orc)"/></g>
+  <text x="810" y="524" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Orchestrator</text>
+  <text x="810" y="550" font-size="14" fill="#ffe4e6" text-anchor="middle">multi-step workflow engine</text>
+
+  <!-- Row 4: Enterprise systems -->
+  <g filter="url(#p5-sh)"><rect x="300" y="610" width="680" height="46" rx="14" fill="url(#p5-ent)"/></g>
+  <text x="640" y="639" font-size="13" font-weight="700" fill="#e2e8f0" text-anchor="middle">Enterprise Systems · via MCP · Jira · GitHub · Slack · Confluence · Salesforce · Postgres</text>
+
+  <!-- connectors -->
+  <g stroke="#94a3b8" stroke-width="2.5" fill="none">
+    <line x1="470" y1="292" x2="470" y2="340"/>
+    <line x1="810" y1="292" x2="810" y2="340"/>
+    <line x1="470" y1="432" x2="470" y2="480"/>
+    <line x1="810" y1="432" x2="810" y2="480"/>
+    <line x1="470" y1="572" x2="470" y2="610"/>
+    <line x1="810" y1="572" x2="810" y2="610"/>
+  </g>
+  <!-- horizontal bidirectional links -->
+  <g stroke="#cbd5e1" stroke-width="2.5" fill="none" stroke-dasharray="6 5">
+    <line x1="620" y1="386" x2="660" y2="386"/>
+    <line x1="620" y1="526" x2="660" y2="526"/>
+    <line x1="620" y1="246" x2="660" y2="246"/>
+  </g>
+  <g fill="#94a3b8" font-size="13" font-weight="700" text-anchor="middle">
+    <text x="640" y="382">↔</text>
+    <text x="640" y="522">↔</text>
+  </g>
+</svg>

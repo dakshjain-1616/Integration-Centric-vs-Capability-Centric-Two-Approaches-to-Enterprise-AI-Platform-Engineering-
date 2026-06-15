@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="w6-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+    <linearGradient id="w6-1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="w6-2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <linearGradient id="w6-3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="w6-4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#d97706"/></linearGradient>
+    <linearGradient id="w6-5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f43f5e"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+    <filter id="w6-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <marker id="w6-arr" markerWidth="14" markerHeight="14" refX="7" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
+  </defs>
+
+  <rect width="1280" height="720" rx="24" fill="url(#w6-bg)"/>
+  <rect x="48" y="40" width="60" height="8" rx="4" fill="url(#w6-5)"/>
+  <text x="48" y="92" font-size="40" font-weight="700" fill="#0f172a">Five Workflow Transformations</text>
+  <text x="48" y="128" font-size="20" fill="#475569">The same brief reframes the daily work — from integration tasks to platform capabilities.</text>
+
+  <!-- column headers -->
+  <text x="300" y="176" font-size="15" font-weight="700" fill="#94a3b8" text-anchor="middle" letter-spacing="1.5">FROM  ·  INTEGRATION-CENTRIC</text>
+  <text x="950" y="176" font-size="15" font-weight="700" fill="#4338ca" text-anchor="middle" letter-spacing="1.5">TO  ·  CAPABILITY-CENTRIC</text>
+
+  <!-- Rows -->
+  <!-- row1 -->
+  <g filter="url(#w6-sh)"><rect x="64" y="196" width="472" height="84" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <circle cx="104" cy="238" r="18" fill="#f1f5f9" stroke="#cbd5e1"/><text x="104" y="244" font-size="16" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+  <text x="140" y="232" font-size="18.5" font-weight="700" fill="#334155">Ad-hoc tool integrations</text>
+  <text x="140" y="258" font-size="14" fill="#94a3b8">scan each server · custom glue per agent</text>
+  <line x1="556" y1="238" x2="724" y2="238" stroke="#1e293b" stroke-width="2.5" marker-end="url(#w6-arr)"/>
+  <g filter="url(#w6-sh)"><rect x="744" y="196" width="472" height="84" rx="16" fill="url(#w6-1)"/></g>
+  <text x="772" y="232" font-size="18.5" font-weight="700" fill="#ffffff">Managed capability platform</text>
+  <text x="772" y="258" font-size="14" fill="#e0e7ff">one registry · versioned · discoverable</text>
+
+  <!-- row2 -->
+  <g filter="url(#w6-sh)"><rect x="64" y="296" width="472" height="84" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <circle cx="104" cy="338" r="18" fill="#f1f5f9" stroke="#cbd5e1"/><text x="104" y="344" font-size="16" font-weight="700" fill="#64748b" text-anchor="middle">2</text>
+  <text x="140" y="332" font-size="18.5" font-weight="700" fill="#334155">Scattered governance</text>
+  <text x="140" y="358" font-size="14" fill="#94a3b8">checks left to each agent or service</text>
+  <line x1="556" y1="338" x2="724" y2="338" stroke="#1e293b" stroke-width="2.5" marker-end="url(#w6-arr)"/>
+  <g filter="url(#w6-sh)"><rect x="744" y="296" width="472" height="84" rx="16" fill="url(#w6-2)"/></g>
+  <text x="772" y="332" font-size="18.5" font-weight="700" fill="#ffffff">Enforced policy pipeline</text>
+  <text x="772" y="358" font-size="14" fill="#d1fae5">one chokepoint · every call · fully audited</text>
+
+  <!-- row3 -->
+  <g filter="url(#w6-sh)"><rect x="64" y="396" width="472" height="84" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <circle cx="104" cy="438" r="18" fill="#f1f5f9" stroke="#cbd5e1"/><text x="104" y="444" font-size="16" font-weight="700" fill="#64748b" text-anchor="middle">3</text>
+  <text x="140" y="432" font-size="18.5" font-weight="700" fill="#334155">Unmanaged context</text>
+  <text x="140" y="458" font-size="14" fill="#94a3b8">histories grow until token limits hit</text>
+  <line x1="556" y1="438" x2="724" y2="438" stroke="#1e293b" stroke-width="2.5" marker-end="url(#w6-arr)"/>
+  <g filter="url(#w6-sh)"><rect x="744" y="396" width="472" height="84" rx="16" fill="url(#w6-3)"/></g>
+  <text x="772" y="432" font-size="18.5" font-weight="700" fill="#ffffff">Engineered context system</text>
+  <text x="772" y="458" font-size="14" fill="#cffafe">budgeted · compressed · prioritized</text>
+
+  <!-- row4 -->
+  <g filter="url(#w6-sh)"><rect x="64" y="496" width="472" height="84" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <circle cx="104" cy="538" r="18" fill="#f1f5f9" stroke="#cbd5e1"/><text x="104" y="544" font-size="16" font-weight="700" fill="#64748b" text-anchor="middle">4</text>
+  <text x="140" y="532" font-size="18.5" font-weight="700" fill="#334155">Monolithic agents</text>
+  <text x="140" y="558" font-size="14" fill="#94a3b8">one agent reasons over every tool</text>
+  <line x1="556" y1="538" x2="724" y2="538" stroke="#1e293b" stroke-width="2.5" marker-end="url(#w6-arr)"/>
+  <g filter="url(#w6-sh)"><rect x="744" y="496" width="472" height="84" rx="16" fill="url(#w6-4)"/></g>
+  <text x="772" y="532" font-size="18.5" font-weight="700" fill="#ffffff">Specialist agent ecosystem</text>
+  <text x="772" y="558" font-size="14" fill="#fff7ed">coordinator routes: direct · broadcast · auction</text>
+
+  <!-- row5 -->
+  <g filter="url(#w6-sh)"><rect x="64" y="596" width="472" height="84" rx="16" fill="#ffffff" stroke="#e2e8f0"/></g>
+  <circle cx="104" cy="638" r="18" fill="#f1f5f9" stroke="#cbd5e1"/><text x="104" y="644" font-size="16" font-weight="700" fill="#64748b" text-anchor="middle">5</text>
+  <text x="140" y="632" font-size="18.5" font-weight="700" fill="#334155">Architecture documents</text>
+  <text x="140" y="658" font-size="14" fill="#94a3b8">validated by manual review</text>
+  <line x1="556" y1="638" x2="724" y2="638" stroke="#1e293b" stroke-width="2.5" marker-end="url(#w6-arr)"/>
+  <g filter="url(#w6-sh)"><rect x="744" y="596" width="472" height="84" rx="16" fill="url(#w6-5)"/></g>
+  <text x="772" y="632" font-size="18.5" font-weight="700" fill="#ffffff">Executable platform</text>
+  <text x="772" y="658" font-size="14" fill="#ffe4e6">141+ tests · CI-validated · demo runs end-to-end</text>
+</svg>

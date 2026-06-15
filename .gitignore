@@ -1,0 +1,93 @@
+# ───────────────────────────── Python ─────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+develop-eggs/
+wheels/
+*.whl
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Test / coverage / type-check caches
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.cache/
+nosetests.xml
+
+# ──────────────────────── Secrets & environment ───────────────────
+# Never commit real credentials. Commit a .env.example instead.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+credentials.*
+*credential*
+service-account*.json
+
+# ───────────────────── Runtime data, logs, databases ──────────────
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+# Generated platform data (keep the directory, ignore its contents)
+neo-mcp/data/*
+!neo-mcp/data/.gitkeep
+
+# ───────────────────────── Claude Code (local) ────────────────────
+# Local, machine-specific Claude settings and runtime locks — not shared.
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.claude/*.lock
+
+# ───────────────────────── Editors / IDEs ─────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+
+# ───────────────────────── OS cruft ───────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ───────────────────────── Misc / tooling ─────────────────────────
+*.bak
+*.tmp
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt

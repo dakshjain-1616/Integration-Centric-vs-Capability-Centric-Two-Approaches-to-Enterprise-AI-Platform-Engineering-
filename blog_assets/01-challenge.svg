@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 600" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="c1-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="c1-hub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="c1-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="c1-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1e293b" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="600" rx="24" fill="url(#c1-bg)"/>
+  <rect x="48" y="40" width="60" height="8" rx="4" fill="url(#c1-accent)"/>
+  <text x="48" y="92" font-size="40" font-weight="700" fill="#0f172a">The Enterprise AI Challenge</text>
+  <text x="48" y="128" font-size="20" fill="#475569">Hundreds of internal tools, databases, and SaaS products — and agents expected to act across all of them.</text>
+
+  <!-- Hub of systems -->
+  <g filter="url(#c1-sh)">
+    <rect x="48" y="170" width="600" height="380" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <text x="76" y="212" font-size="17" font-weight="700" fill="#64748b" letter-spacing="1.5">THE SPRAWL</text>
+
+  <!-- central agent -->
+  <circle cx="348" cy="380" r="62" fill="url(#c1-hub)"/>
+  <text x="348" y="372" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">AI</text>
+  <text x="348" y="396" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Agent</text>
+
+  <!-- connecting lines -->
+  <g stroke="#cbd5e1" stroke-width="2">
+    <line x1="348" y1="380" x2="150" y2="270"/>
+    <line x1="348" y1="380" x2="300" y2="250"/>
+    <line x1="348" y1="380" x2="470" y2="248"/>
+    <line x1="348" y1="380" x2="560" y2="300"/>
+    <line x1="348" y1="380" x2="150" y2="480"/>
+    <line x1="348" y1="380" x2="300" y2="510"/>
+    <line x1="348" y1="380" x2="470" y2="512"/>
+    <line x1="348" y1="380" x2="560" y2="470"/>
+  </g>
+
+  <!-- tool chips -->
+  <g font-size="14" font-weight="600" text-anchor="middle">
+    <g><rect x="96" y="252" width="96" height="34" rx="17" fill="#eff6ff" stroke="#bfdbfe"/><text x="144" y="274" fill="#1d4ed8">Jira</text></g>
+    <g><rect x="252" y="232" width="96" height="34" rx="17" fill="#f5f3ff" stroke="#ddd6fe"/><text x="300" y="254" fill="#6d28d9">GitHub</text></g>
+    <g><rect x="424" y="230" width="96" height="34" rx="17" fill="#ecfeff" stroke="#a5f3fc"/><text x="472" y="252" fill="#0e7490">Slack</text></g>
+    <g><rect x="520" y="284" width="116" height="34" rx="17" fill="#eef2ff" stroke="#c7d2fe"/><text x="578" y="306" fill="#4338ca">Confluence</text></g>
+    <g><rect x="92" y="464" width="112" height="34" rx="17" fill="#fff7ed" stroke="#fed7aa"/><text x="148" y="486" fill="#c2410c">Salesforce</text></g>
+    <g><rect x="256" y="494" width="108" height="34" rx="17" fill="#ecfdf5" stroke="#a7f3d0"/><text x="310" y="516" fill="#047857">Postgres</text></g>
+    <g><rect x="430" y="496" width="84" height="34" rx="17" fill="#fef2f2" stroke="#fecaca"/><text x="472" y="518" fill="#b91c1c">HR API</text></g>
+    <g><rect x="520" y="454" width="104" height="34" rx="17" fill="#f8fafc" stroke="#e2e8f0"/><text x="572" y="476" fill="#334155">Finance</text></g>
+  </g>
+
+  <!-- Four challenges -->
+  <text x="700" y="212" font-size="17" font-weight="700" fill="#64748b" letter-spacing="1.5">FOUR HARD PROBLEMS</text>
+
+  <g filter="url(#c1-sh)">
+    <rect x="700" y="232" width="262" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="990" y="232" width="242" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="700" y="402" width="262" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="990" y="402" width="242" height="148" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+
+  <!-- challenge 1 discovery -->
+  <circle cx="734" cy="270" r="20" fill="#e0e7ff"/>
+  <circle cx="731" cy="267" r="8" fill="none" stroke="#4f46e5" stroke-width="3"/>
+  <line x1="737" y1="273" x2="744" y2="280" stroke="#4f46e5" stroke-width="3" stroke-linecap="round"/>
+  <text x="770" y="276" font-size="19" font-weight="700" fill="#0f172a">Discovery</text>
+  <text x="724" y="312" font-size="14.5" fill="#475569">What capabilities even</text>
+  <text x="724" y="334" font-size="14.5" fill="#475569">exist across systems?</text>
+
+  <!-- challenge 2 policy -->
+  <path d="M1024 252 l18 7 v12 c0 12 -8 19 -18 23 c-10 -4 -18 -11 -18 -23 v-12 z" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="1058" y="276" font-size="19" font-weight="700" fill="#0f172a">Policy</text>
+  <text x="1014" y="312" font-size="14.5" fill="#475569">Does this call comply</text>
+  <text x="1014" y="334" font-size="14.5" fill="#475569">with governance rules?</text>
+
+  <!-- challenge 3 context -->
+  <rect x="716" y="442" width="36" height="28" rx="6" fill="#cffafe" stroke="#0891b2" stroke-width="2.5"/>
+  <line x1="724" y1="452" x2="744" y2="452" stroke="#0891b2" stroke-width="2.5"/>
+  <line x1="724" y1="460" x2="738" y2="460" stroke="#0891b2" stroke-width="2.5"/>
+  <text x="770" y="446" font-size="19" font-weight="700" fill="#0f172a">Context</text>
+  <text x="724" y="492" font-size="14.5" fill="#475569">Staying within LLM</text>
+  <text x="724" y="514" font-size="14.5" fill="#475569">token limits.</text>
+
+  <!-- challenge 4 orchestration -->
+  <g stroke="#d97706" stroke-width="2.5" fill="#fef3c7">
+    <circle cx="1014" cy="446" r="7"/>
+    <circle cx="1044" cy="446" r="7"/>
+    <circle cx="1029" cy="472" r="7"/>
+  </g>
+  <line x1="1021" y1="446" x2="1037" y2="446" stroke="#d97706" stroke-width="2.5"/>
+  <line x1="1017" y1="452" x2="1026" y2="467" stroke="#d97706" stroke-width="2.5"/>
+  <line x1="1041" y1="452" x2="1032" y2="467" stroke="#d97706" stroke-width="2.5"/>
+  <text x="1062" y="446" font-size="19" font-weight="700" fill="#0f172a">Orchestrate</text>
+  <text x="1004" y="492" font-size="14.5" fill="#475569">Multi-step workflows</text>
+  <text x="1004" y="514" font-size="14.5" fill="#475569">without brittle glue.</text>
+</svg>

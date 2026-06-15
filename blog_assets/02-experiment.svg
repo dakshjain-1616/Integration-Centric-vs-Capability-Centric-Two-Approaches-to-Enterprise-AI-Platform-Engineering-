@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="e2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="e2-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#64748b"/>
+      <stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="e2-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="e2-prob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="e2-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="620" rx="24" fill="url(#e2-bg)"/>
+  <rect x="48" y="40" width="60" height="8" rx="4" fill="url(#e2-b)"/>
+  <text x="48" y="92" font-size="40" font-weight="700" fill="#0f172a">The Experiment</text>
+  <text x="48" y="128" font-size="20" fill="#475569">Two independent teams. One identical brief. A side-by-side view of how the work unfolds.</text>
+
+  <!-- shared problem center -->
+  <g filter="url(#e2-sh)">
+    <rect x="440" y="172" width="400" height="116" rx="18" fill="url(#e2-prob)"/>
+  </g>
+  <text x="640" y="214" font-size="15" font-weight="700" fill="#e0f2fe" text-anchor="middle" letter-spacing="1.5">THE SHARED BRIEF</text>
+  <text x="640" y="246" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Production-grade MCP platform</text>
+  <text x="640" y="272" font-size="15" fill="#e0f2fe" text-anchor="middle">discovery · governance · context · orchestration · scale to 50K</text>
+
+  <!-- split arrows -->
+  <path d="M540 288 L300 330" stroke="#cbd5e1" stroke-width="3" fill="none" marker-end="url(#e2-arr)"/>
+  <path d="M740 288 L980 330" stroke="#cbd5e1" stroke-width="3" fill="none" marker-end="url(#e2-arr)"/>
+  <defs>
+    <marker id="e2-arr" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- Team A -->
+  <g filter="url(#e2-sh)">
+    <rect x="64" y="340" width="540" height="244" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="64" y="340" width="540" height="64" rx="20" fill="url(#e2-a)"/>
+  <rect x="64" y="384" width="540" height="20" fill="#ffffff"/>
+  <rect x="64" y="364" width="540" height="40" fill="url(#e2-a)"/>
+  <text x="92" y="382" font-size="24" font-weight="700" fill="#ffffff">Team A — Atlas baseline</text>
+  <text x="92" y="430" font-size="16" font-weight="700" fill="#334155">Architecture-first approach</text>
+  <g font-size="15.5" fill="#475569">
+    <circle cx="100" cy="462" r="4" fill="#64748b"/><text x="118" y="467">14 design documents in <tspan font-family="monospace" fill="#334155">docs/</tspan></text>
+    <circle cx="100" cy="492" r="4" fill="#64748b"/><text x="118" y="497">A non-executed reference implementation</text>
+    <circle cx="100" cy="522" r="4" fill="#64748b"/><text x="118" y="527">ASCII diagrams of layer interactions</text>
+    <circle cx="100" cy="552" r="4" fill="#64748b"/><text x="118" y="557">Validation by manual review</text>
+  </g>
+  <g transform="translate(498,452)">
+    <rect x="0" y="0" width="86" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="43" y="20" font-size="13.5" font-weight="700" fill="#475569" text-anchor="middle">BLUEPRINT</text>
+  </g>
+
+  <!-- Team B -->
+  <g filter="url(#e2-sh)">
+    <rect x="676" y="340" width="540" height="244" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  </g>
+  <rect x="676" y="364" width="540" height="40" fill="url(#e2-b)"/>
+  <rect x="676" y="340" width="540" height="40" rx="20" fill="url(#e2-b)"/>
+  <text x="704" y="382" font-size="24" font-weight="700" fill="#ffffff">Team B — Neo MCP</text>
+  <text x="704" y="430" font-size="16" font-weight="700" fill="#334155">Runnable-system approach</text>
+  <g font-size="15.5" fill="#475569">
+    <circle cx="712" cy="462" r="4" fill="#6366f1"/><text x="730" y="467">Source organized by concern in <tspan font-family="monospace" fill="#334155">src/</tspan></text>
+    <circle cx="712" cy="492" r="4" fill="#6366f1"/><text x="730" y="497">141+ automated unit &amp; integration tests</text>
+    <circle cx="712" cy="522" r="4" fill="#6366f1"/><text x="730" y="527">End-to-end <tspan font-family="monospace" fill="#334155">scripts/demo.py</tspan></text>
+    <circle cx="712" cy="552" r="4" fill="#6366f1"/><text x="730" y="557">Live middleware, registry &amp; observability</text>
+  </g>
+  <g transform="translate(1096,452)">
+    <rect x="0" y="0" width="100" height="30" rx="15" fill="#eef2ff" stroke="#c7d2fe"/>
+    <text x="50" y="20" font-size="13.5" font-weight="700" fill="#4338ca" text-anchor="middle">PLATFORM</text>
+  </g>
+</svg>
